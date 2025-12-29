@@ -1,0 +1,382 @@
+{
+    "intents": [
+        {
+            "intent": "greeting",
+            "text": [
+                "Hi",
+                "How are you?",
+                "Is anyone there?",
+                "Hello",
+                "Good day",
+                "What's up",
+                "how are ya",
+                "heyy",
+                "whatsup"
+            ],
+            "responses": [
+                "Hello!",
+                "Good to see you again!",
+                "Hi there, how can I help?"
+            ]
+        },
+        {
+            "intent": "login_help",
+            "text": [
+                "how to login",
+                "login",
+                "i cannot login",
+                "login help",
+                "where do i login",
+                "sign in",
+                "forgot password",
+                "reset password"
+            ],
+            "responses": [
+                "To login to the Student Portal, go to https://portal.university.edu and use your Student ID. If you forgot your password, click 'Forgot Password' on the login page or contact IT support."
+            ]
+        },
+        {
+            "intent": "admission_requirements",
+            "text": [
+                "admission requirements",
+                "how to apply",
+                "application process",
+                "what do i need to apply",
+                "documents for admission",
+                "enrollment info"
+            ],
+            "responses": [
+                "To apply, you need your high school transcript, two letters of recommendation, and a completed application form. Specific requirements may vary by department."
+            ]
+        },
+        {
+            "intent": "admission_deadline",
+            "text": [
+                "when is the application deadline",
+                "application deadline",
+                "last date to apply",
+                "admission dates"
+            ],
+            "responses": [
+                "The general admission deadline for the Fall semester is August 1st. For Spring semester, it is December 15th."
+            ]
+        },
+        {
+            "intent": "fees_payment",
+            "text": [
+                "how to pay tuition",
+                "payment methods",
+                "pay fees",
+                "bursar office pay",
+                "online payment"
+            ],
+            "responses": [
+                "Tuition fees can be paid online via the Student Portal under the 'Financials' tab, or in-person at the Bursar's Office using cash or check."
+            ]
+        },
+        {
+            "intent": "refund_policy",
+            "text": [
+                "tuition refund",
+                "get my money back",
+                "refund policy",
+                "dropping class refund"
+            ],
+            "responses": [
+                "Full refunds are available if you drop a class within the first two weeks of the semester. After that, a partial refund schedule applies."
+            ]
+        },
+        {
+            "intent": "course_registration",
+            "text": [
+                "how to register for classes",
+                "add drop classes",
+                "course registration",
+                "pick classes",
+                "enroll in courses"
+            ],
+            "responses": [
+                "Course registration opens two weeks before the start of the semester. Log in to the Student Portal and go to 'Academics' > 'Register for Classes'."
+            ]
+        },
+        {
+            "intent": "transcript_request",
+            "text": [
+                "how to get transcript",
+                "official transcript",
+                "unofficial transcript request",
+                "academic records"
+            ],
+            "responses": [
+                "You can request official transcripts through the Registrar's Office website. Unofficial transcripts can be downloaded instantly from the Student Portal under 'Academic Records'."
+            ]
+        },
+        {
+            "intent": "campus_events",
+            "text": [
+                "what events are happening",
+                "campus activities",
+                "upcoming events",
+                "social events"
+            ],
+            "responses": [
+                "Check the 'Campus Life' section on the website for a calendar of events, including the Spring Concert, International Food Fair, and weekly movie nights."
+            ]
+        },
+        {
+            "intent": "graduation_info",
+            "text": [
+                "when is graduation",
+                "commencement ceremony",
+                "graduation date",
+                "graduation requirements"
+            ],
+            "responses": [
+                "The annual commencement ceremony is held in May. Specific dates and ticket information will be emailed to graduating seniors in early Spring."
+            ]
+        },
+        {
+            "intent": "view_grades",
+            "text": [
+                "how to view grades",
+                "check my grades",
+                "where are my grades",
+                "see my marks",
+                "grade report"
+            ],
+            "responses": [
+                "To view your grades, log into the Student Portal and navigate to 'Academic Records' or 'Grades'. You can see current course grades, past grades, and your GPA."
+            ]
+        },
+        {
+            "intent": "attendance_records",
+            "text": [
+                "check attendance",
+                "my attendance record",
+                "how many classes did i miss",
+                "attendance percentage"
+            ],
+            "responses": [
+                "Your attendance records are available in the Student Portal under the 'Attendance' tab or within your course pages. Attendance may affect your overall grade."
+            ]
+        },
+        {
+            "intent": "parent_portal_access",
+            "text": [
+                "parent portal",
+                "how can parents see grades",
+                "parent account",
+                "link children to account"
+            ],
+            "responses": [
+                "Parents can access the Parent Portal at https://portal.university.edu/parent to view grades, attendance, schedules, and communicate with teachers. You can link multiple children to one account."
+            ]
+        },
+        {
+            "intent": "course_materials",
+            "text": [
+                "where are course materials",
+                "syllabus",
+                "lecture notes",
+                "assignments",
+                "textbooks"
+            ],
+            "responses": [
+                "Course materials including syllabi, lecture notes, and assignments are available in the Student Portal under your specific course pages or in the Learning Management System."
+            ]
+        },
+        {
+            "intent": "schedule_view",
+            "text": [
+                "my class schedule",
+                "when is my next class",
+                "view timetable",
+                "course timings"
+            ],
+            "responses": [
+                "Your class schedule is available in the Student Portal under 'Academics' > 'My Schedule'. You can view daily, weekly, or semester schedules."
+            ]
+        },
+        {
+            "intent": "contact_teacher",
+            "text": [
+                "how to contact teacher",
+                "email professor",
+                "message instructor",
+                "talk to teacher"
+            ],
+            "responses": [
+                "You can contact teachers through the messaging system in the Student Portal or find their email addresses in the faculty directory on the school website."
+            ]
+        },
+        {
+            "intent": "technical_support",
+            "text": [
+                "portal not working",
+                "technical issue",
+                "cant access portal",
+                "system error",
+                "IT help"
+            ],
+            "responses": [
+                "For technical support with the Student Portal, contact the IT Help Desk at itsupport@university.edu or call 555-TECH-HELP. They're available Monday-Friday, 8 AM - 5 PM."
+            ]
+        },
+        {
+            "intent": "library_access",
+            "text": [
+                "library hours",
+                "access library resources",
+                "borrow books",
+                "library database"
+            ],
+            "responses": [
+                "The library is open Monday-Friday 8 AM - 10 PM, weekends 10 AM - 6 PM. Access online databases and resources through the Student Portal under 'Library Resources'."
+            ]
+        },
+        {
+            "intent": "scholarship_info",
+            "text": [
+                "scholarships available",
+                "financial aid",
+                "how to apply for scholarship",
+                "funding opportunities"
+            ],
+            "responses": [
+                "Scholarship information is available on the Financial Aid page. Applications typically open in January. Visit the Student Portal under 'Financial Aid' > 'Scholarships' for details."
+            ]
+        },
+        {
+            "intent": "exam_schedule",
+            "text": [
+                "when are exams",
+                "exam timetable",
+                "final exam dates",
+                "midterm schedule"
+            ],
+            "responses": [
+                "Exam schedules are posted in the Student Portal under 'Academics' > 'Exam Schedule' at least two weeks before the exam period. Check your course pages for specific exam dates."
+            ]
+        },
+        {
+            "intent": "student_id_card",
+            "text": [
+                "get student id",
+                "lost id card",
+                "replace id",
+                "student card"
+            ],
+            "responses": [
+                "You can get a new student ID card at the Student Services Office. Bring a photo ID and your student number. Replacement cards cost $10."
+            ]
+        },
+        {
+            "intent": "parking_info",
+            "text": [
+                "parking permit",
+                "where to park",
+                "student parking",
+                "parking fees"
+            ],
+            "responses": [
+                "Student parking permits can be purchased through the Student Portal under 'Campus Services'. Permits cost $150 per semester. Parking is available in lots A, B, and C."
+            ]
+        },
+        {
+            "intent": "health_services",
+            "text": [
+                "health center",
+                "medical services",
+                "student clinic",
+                "health insurance"
+            ],
+            "responses": [
+                "The Student Health Center is located in Building 5 and is open Monday-Friday 9 AM - 5 PM. Call 555-HEALTH for appointments. All students are required to have health insurance."
+            ]
+        },
+        {
+            "intent": "counseling_services",
+            "text": [
+                "counseling",
+                "mental health support",
+                "talk to counselor",
+                "therapy services"
+            ],
+            "responses": [
+                "Free counseling services are available to all students. Schedule an appointment through the Student Portal or call the Counseling Center at 555-COUNSEL. All sessions are confidential."
+            ]
+        },
+        {
+            "intent": "drop_add_deadline",
+            "text": [
+                "drop class deadline",
+                "add drop period",
+                "withdraw from course",
+                "last day to drop"
+            ],
+            "responses": [
+                "The add/drop period is the first two weeks of the semester. After that, you can withdraw from a course until week 10, but it will appear as 'W' on your transcript."
+            ]
+        },
+        {
+            "intent": "academic_calendar",
+            "text": [
+                "academic calendar",
+                "semester dates",
+                "school holidays",
+                "break schedule"
+            ],
+            "responses": [
+                "The academic calendar is available on the school website and in the Student Portal. Fall semester: September-December. Spring semester: January-May. Summer session: June-August."
+            ]
+        },
+        {
+            "intent": "tutoring_services",
+            "text": [
+                "tutoring",
+                "academic help",
+                "study support",
+                "peer tutoring"
+            ],
+            "responses": [
+                "Free tutoring is available at the Learning Center in Building 3. Schedule sessions through the Student Portal under 'Academic Support' or drop in during open hours: Monday-Thursday 2-8 PM."
+            ]
+        },
+        {
+            "intent": "career_services",
+            "text": [
+                "career help",
+                "job search",
+                "resume review",
+                "internship opportunities"
+            ],
+            "responses": [
+                "Career Services offers resume reviews, mock interviews, and job search assistance. Book an appointment through the Student Portal or visit the Career Center in Building 7."
+            ]
+        },
+        {
+            "intent": "student_clubs",
+            "text": [
+                "join a club",
+                "student organizations",
+                "extracurricular activities",
+                "club list"
+            ],
+            "responses": [
+                "We have over 50 student clubs! View the complete list and join clubs through the Student Portal under 'Campus Life' > 'Clubs & Organizations'. Club Fair is held in September."
+            ]
+        },
+        {
+            "intent": "wifi_access",
+            "text": [
+                "wifi password",
+                "connect to wifi",
+                "internet access",
+                "network login"
+            ],
+            "responses": [
+                "Connect to the 'UniversityWiFi' network using your student ID and portal password. For guest wifi, use 'UniversityGuest' - no password required."
+            ]
+        }
+    ]
+}
